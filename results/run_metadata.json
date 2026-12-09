@@ -1,0 +1,142 @@
+{
+  "platform": "macOS-27.0-arm64-arm-64bit",
+  "machine": "arm64",
+  "python": "3.12.16",
+  "torch": "2.6.0",
+  "numpy": "1.26.4",
+  "pandas": "2.2.3",
+  "sklearn": "1.4.2",
+  "device": "cpu",
+  "threads": 4,
+  "training_performed": false,
+  "checkpoint_hashes_unchanged": true,
+  "elapsed_evaluation_seconds": 0.9776411661878228,
+  "input_shape": [
+    11113,
+    1426
+  ],
+  "cohorts": {
+    "tgem": {
+      "samples": 92,
+      "positive": 37,
+      "negative": 55
+    },
+    "tfu": {
+      "samples": 60,
+      "positive": 35,
+      "negative": 25
+    },
+    "tem": {
+      "samples": 46,
+      "positive": 23,
+      "negative": 23
+    },
+    "gem": {
+      "samples": 46,
+      "positive": 23,
+      "negative": 23
+    },
+    "cis": {
+      "samples": 40,
+      "positive": 20,
+      "negative": 20
+    },
+    "sor": {
+      "samples": 26,
+      "positive": 13,
+      "negative": 13
+    },
+    "fu": {
+      "samples": 21,
+      "positive": 10,
+      "negative": 11
+    }
+  },
+  "checkpoint_sha256": {
+    "vendor/code/model_save/code_adv_norm/auroc/tgem/target_classifier_0.pt": "a34087861dc13636f8b6e731fd3b9fab5aa550a6e8bd489b8e997e4313dbba50",
+    "vendor/code/model_save/code_adv_norm/auroc/tgem/target_classifier_1.pt": "f46b65f25eeb43d257c87ecf6db525de8efece5a790b23c48ce1f79821c2bedc",
+    "vendor/code/model_save/code_adv_norm/auroc/tgem/target_classifier_2.pt": "2295d2f1bf10e80c3ccd3d20adf2175f32b0269bd6420755240b78bfb97db131",
+    "vendor/code/model_save/code_adv_norm/auroc/tgem/target_classifier_3.pt": "aa1faf6133c69eeb86cac2b0ca6c671e2f8eaccdcac652243b1e52db0ab45481",
+    "vendor/code/model_save/code_adv_norm/auroc/tgem/target_classifier_4.pt": "0a033b989388e36cee2019286c175a2a1f81392ca986f6d0f1906fb74d3a1f2d",
+    "vendor/code/model_save/code_adv_norm/auroc/tfu/target_classifier_0.pt": "669558b36bc93ad290a6d899e908cfff1841067124f5cefdfc5883cd75fb3528",
+    "vendor/code/model_save/code_adv_norm/auroc/tfu/target_classifier_1.pt": "cb0431b2553ed21c30c02ee48014d5996f10abe61d1698a6665ec9770d0fa292",
+    "vendor/code/model_save/code_adv_norm/auroc/tfu/target_classifier_2.pt": "3fd11b952cff5a9909c4a95985b4db70716bad6d881ad32c79035612326afadc",
+    "vendor/code/model_save/code_adv_norm/auroc/tfu/target_classifier_3.pt": "aee4eae6b899e77e43202b75a1a1f9efc0804e807fb6058dfdb0d252bfae407c",
+    "vendor/code/model_save/code_adv_norm/auroc/tfu/target_classifier_4.pt": "b1dd7c7b4693d370c5a72809b70110f0d95f2882de85f05029b2ec83762b80d7",
+    "vendor/code/model_save/code_adv_norm/auroc/tem/target_classifier_0.pt": "99ae4fea3742d5069f515aec3507bb40661fac0043da43304c698702c28e24aa",
+    "vendor/code/model_save/code_adv_norm/auroc/tem/target_classifier_1.pt": "021f3f8803fe87e2f1b3ec0db23d9b5f9f1636b98f756ecfb3d398b9db81eee4",
+    "vendor/code/model_save/code_adv_norm/auroc/tem/target_classifier_2.pt": "08319cd7bff6b1ecc5be90dfcc96ff1624d37211f31a251837a068fece645537",
+    "vendor/code/model_save/code_adv_norm/auroc/tem/target_classifier_3.pt": "e0f6988795c0f79c28a830ec8e5699f5480356c81fc5cdedba8b38486744bb5f",
+    "vendor/code/model_save/code_adv_norm/auroc/tem/target_classifier_4.pt": "e83141eec7a02e6cd78a08d58d5ea85c4fbdbe8374411f11c2f0a201772eaa6a",
+    "vendor/code/model_save/code_adv_norm/auroc/gem/target_classifier_0.pt": "043b6f5e0ba933542c59da7c136569b65a0a89e14fb95848693864b3e076f407",
+    "vendor/code/model_save/code_adv_norm/auroc/gem/target_classifier_1.pt": "e8264a7cfc688553d5188a344a9ee87f7a786a5dd93e95c9c6655f83077a0a9b",
+    "vendor/code/model_save/code_adv_norm/auroc/gem/target_classifier_2.pt": "5957fca7d7a2b6c5386ccc38ee786e0832b6190e176298a8bf1d51251c2bf110",
+    "vendor/code/model_save/code_adv_norm/auroc/gem/target_classifier_3.pt": "e900176872a88336f921b4e2fbf932b80b643472f4fdc7b36486a2b4a8671058",
+    "vendor/code/model_save/code_adv_norm/auroc/gem/target_classifier_4.pt": "3199ed4550544f7f679dbfb7d1a8fb19acbfcfb2fb59b6253b3e65b90ca12bc3",
+    "vendor/code/model_save/code_adv_norm/auroc/cis/target_classifier_0.pt": "4f03a3a00dd7a9d3a6eada57e0d0f02148bda49bf32c9b982ec9f40340fac785",
+    "vendor/code/model_save/code_adv_norm/auroc/cis/target_classifier_1.pt": "c0fc1a9b98f67c1cd2746936731caa7d11d4de6fce80209d40a76815c7577950",
+    "vendor/code/model_save/code_adv_norm/auroc/cis/target_classifier_2.pt": "3717948a8680be261620e025bad70237a3d4c323856aa1e2d8e9bcf0ef77c7bc",
+    "vendor/code/model_save/code_adv_norm/auroc/cis/target_classifier_3.pt": "dddf11cb3569a8edcd32d7c655448025ff385ccb58e72d658b01c2a49d9c2efb",
+    "vendor/code/model_save/code_adv_norm/auroc/cis/target_classifier_4.pt": "2690eda8cc7fe6a691314c2eeeb449ca076abe59e4c2e7f846150069814a0299",
+    "vendor/code/model_save/code_adv_norm/auroc/sor/target_classifier_0.pt": "f5e3b59fea116589b9c84f36915976ee2183c7a4e7e607049e59ba3e6d7d4721",
+    "vendor/code/model_save/code_adv_norm/auroc/sor/target_classifier_1.pt": "c2f20c512b39c96ffbfc967d7691fb215da56b544cc4b236a5b8d4ce40a45ad8",
+    "vendor/code/model_save/code_adv_norm/auroc/sor/target_classifier_2.pt": "f769af4585e576025de287f901f7ad9dcb87ee9bfcae4d06fb5c035323eaaffa",
+    "vendor/code/model_save/code_adv_norm/auroc/sor/target_classifier_3.pt": "8c8ade0ccc94e773921322ffa18dabba646e75dd5d87ed11003b505f0c90b426",
+    "vendor/code/model_save/code_adv_norm/auroc/sor/target_classifier_4.pt": "f04e6fed6357ade952ac5ed2959d4d701ae4927fca6fdd1937ffa5e86d6e0f84",
+    "vendor/code/model_save/code_adv_norm/auroc/fu/target_classifier_0.pt": "c9b4944726ae2086120c0ae67259ac6834cba6dbd465ecb88d93b14fc7b69c04",
+    "vendor/code/model_save/code_adv_norm/auroc/fu/target_classifier_1.pt": "2b5f8a8ad28cdb8848678950d6b64080bb928f48dc4aad95ff7e65036058bf74",
+    "vendor/code/model_save/code_adv_norm/auroc/fu/target_classifier_2.pt": "cacc61d7c01cde6fbd069b373dd82de99eca10f10bf1b2c17c085beab9ccec26",
+    "vendor/code/model_save/code_adv_norm/auroc/fu/target_classifier_3.pt": "c8b11c97699e22f67a10e565fd92041e1476dd3e1ff61dbc8e2818825950b525",
+    "vendor/code/model_save/code_adv_norm/auroc/fu/target_classifier_4.pt": "d30e7066330cbb94ca3d3f97f70baf0d391a478ca985d742d312f312b4964a86",
+    "vendor/code/model_save/code_adv_norm/auprc/tgem/target_classifier_0.pt": "767a460a35fdf15628f05bfdf6151794c90347c1b442e623bb8d00fe391990b2",
+    "vendor/code/model_save/code_adv_norm/auprc/tgem/target_classifier_1.pt": "040d93d6d873ab4446a94a04535c7963a5ad61bc3cffc1484751cc0f0a3111f8",
+    "vendor/code/model_save/code_adv_norm/auprc/tgem/target_classifier_2.pt": "60c758dcdca92bebd80cf13dc936815c6f113ee937d7f684c94f92334390f28c",
+    "vendor/code/model_save/code_adv_norm/auprc/tgem/target_classifier_3.pt": "c28f845ed54bf6312dfdd03e9089e089e48509641a77fd0b01c877ba56c86ac4",
+    "vendor/code/model_save/code_adv_norm/auprc/tgem/target_classifier_4.pt": "adf79d71830be65139dd726be347dfe4ddf45e25fb6208d66027382fdfce980a",
+    "vendor/code/model_save/code_adv_norm/auprc/tfu/target_classifier_0.pt": "0ed2c91c4e544073102ee38d4bf2ffd70a5fa8bff8c44a734eff0752453fe1b7",
+    "vendor/code/model_save/code_adv_norm/auprc/tfu/target_classifier_1.pt": "c929b0ddd35d4749cc379b8f02104306946425ddbc589694bcc6c4fa9c33b1e1",
+    "vendor/code/model_save/code_adv_norm/auprc/tfu/target_classifier_2.pt": "169c4de45fab4941cd5c27e3ea6c8cfb734a548f20cf90218031b48c90596f03",
+    "vendor/code/model_save/code_adv_norm/auprc/tfu/target_classifier_3.pt": "8c82c0c18cbd6bf1cf3116b0c5d59ea47a9a7c2211ad2cb2b5c9445b7d85b2ce",
+    "vendor/code/model_save/code_adv_norm/auprc/tfu/target_classifier_4.pt": "7ffb9b06e04451387677a0f65e7eace3a7e5da5b40b6de3d51ebfaf3b0c50d70",
+    "vendor/code/model_save/code_adv_norm/auprc/tem/target_classifier_0.pt": "a8f161268d4599de3002836e14f13755c50fae5b024f38d6cca9ed6d8c45693f",
+    "vendor/code/model_save/code_adv_norm/auprc/tem/target_classifier_1.pt": "a48c29e4dfcf3d20a72309e104cff9e254bbff96ed4a1340803e576d79627f23",
+    "vendor/code/model_save/code_adv_norm/auprc/tem/target_classifier_2.pt": "4481e9e45a095f0ebc481c805bbe0b0264085aec60fa2a6c1c965e0401ae4b58",
+    "vendor/code/model_save/code_adv_norm/auprc/tem/target_classifier_3.pt": "4de9cedb0e74bef4c4fa5c15ef049264543b2a9800535545bc88bb74ca1c1adb",
+    "vendor/code/model_save/code_adv_norm/auprc/tem/target_classifier_4.pt": "6c6d8160f00706e2eb3a4fdd604c221c44a25add23d4095cc03fffc77b7f0d09",
+    "vendor/code/model_save/code_adv_norm/auprc/gem/target_classifier_0.pt": "1f60c375a262087a61d8363acd2150d88663fdf9e8cdd59621f86746a455790d",
+    "vendor/code/model_save/code_adv_norm/auprc/gem/target_classifier_1.pt": "ab6cbf38bd0312373c7201c5ba761b3d7c6fc14f384cdd5a3d1f918ef423634a",
+    "vendor/code/model_save/code_adv_norm/auprc/gem/target_classifier_2.pt": "c1838d7ef3688e7144406b6406466113f2625ef2a3b0d1ef51d27f314fdc2fad",
+    "vendor/code/model_save/code_adv_norm/auprc/gem/target_classifier_3.pt": "916aef1b6f231b901267051596f990ce32e1503664329acb61af3850f57aa605",
+    "vendor/code/model_save/code_adv_norm/auprc/gem/target_classifier_4.pt": "05d1627b56dbd255106b48a2ce1ea765dbad4698f02b5336bfc8d1f16b5932d4",
+    "vendor/code/model_save/code_adv_norm/auprc/cis/target_classifier_0.pt": "5652349ca2149542125d2ef4a5143c51e9343707bed1b619349b1f438c248e08",
+    "vendor/code/model_save/code_adv_norm/auprc/cis/target_classifier_1.pt": "a67013bdd5cca06537ca175fe3fb1eb666095e8e1475b00daff133845a0c1766",
+    "vendor/code/model_save/code_adv_norm/auprc/cis/target_classifier_2.pt": "8cfd05ac98fab0625c335070d0b0cea1a80c3e657f534e13bf470aadcfab48a6",
+    "vendor/code/model_save/code_adv_norm/auprc/cis/target_classifier_3.pt": "83c5b82664375f4f685b434200ce376c955c80cecb0667e684f67f21ac250523",
+    "vendor/code/model_save/code_adv_norm/auprc/cis/target_classifier_4.pt": "ae5ff2b08dfac72425f35e4ec3a326cd0f9f6c6a60a0b3c5b60cd609b6e28bd9",
+    "vendor/code/model_save/code_adv_norm/auprc/sor/target_classifier_0.pt": "26ca699d030225d8390121180b8e45995022580d46f7a4d028e6fa3ab499be28",
+    "vendor/code/model_save/code_adv_norm/auprc/sor/target_classifier_1.pt": "18b397d9ef1e1ac25b85e20ce0b806685dcfa7a418ea47529f30b6c1c34a6f10",
+    "vendor/code/model_save/code_adv_norm/auprc/sor/target_classifier_2.pt": "0209db1195a036a98e84053ee9600cf2fe7d3639fffc2ec7e38520a68e0c8da6",
+    "vendor/code/model_save/code_adv_norm/auprc/sor/target_classifier_3.pt": "3115f5a437c2a2f12306064383cf0bb876a8d16fbae0b8f67570e1ff69f1263f",
+    "vendor/code/model_save/code_adv_norm/auprc/sor/target_classifier_4.pt": "6066851835a57a872fafdf423d263957184070eaf609d11cb5a43c0573e2b253",
+    "vendor/code/model_save/code_adv_norm/auprc/fu/target_classifier_0.pt": "7ab1ec149c3b30bf0e2b153d6dd75bbc981767639d3d0e992cb69111493da824",
+    "vendor/code/model_save/code_adv_norm/auprc/fu/target_classifier_1.pt": "fd61f170c27238cea3e375ec12fff89edb7ecda8db04e0b82756957e67cab9d0",
+    "vendor/code/model_save/code_adv_norm/auprc/fu/target_classifier_2.pt": "ed2110443ebe11b73cfeead0b0566fb0d2f6b6179d36a0b8097da86ab69927c7",
+    "vendor/code/model_save/code_adv_norm/auprc/fu/target_classifier_3.pt": "1d0b3ee049c3d8554a4110520bd0214995187e548e732fa6fab2cac0b0b96fb4",
+    "vendor/code/model_save/code_adv_norm/auprc/fu/target_classifier_4.pt": "2f6ca205662a8bbe6afa90fa8fa14187e3e9cbabb194e535749332f1e666aef1"
+  },
+  "code_sha256": {
+    "data.py": "cd62318e5c6c43cdc482fd7f91346415c2e941d6bbd221e7c81af11ebcc628a3",
+    "fine_tuning.py": "ccd0e194a26c0086c9a934f50bef2068e5e5b41e59320e55be7a6c5b9ba55911",
+    "mlp.py": "40205cf27e260affff2c99913eef7946e526029067236df6ce3836080e495442",
+    "encoder_decoder.py": "6aaa353fcee841e1d68e89b0187059d5c514103f86204214833a76a477a74db7",
+    "evaluation_utils.py": "c5bd9af16444467fa4109099693a3b733c7c9135ceba061d78d28a4646087277"
+  },
+  "model_source": "https://codeocean.com/capsule/1993810/tree/v1",
+  "data_source": "https://zenodo.org/records/4776448",
+  "deviations": [
+    "Native macOS arm64 CPU with Python 3.12 / modern libraries instead of archived Linux CUDA environment.",
+    "torch.load forced to CPU with weights_only=True; author source files are unchanged.",
+    "Unused cell-line training/validation loaders skipped; all five supplied checkpoint models are evaluated on the original clinical cohorts.",
+    "Fixed inference seed per checkpoint; evaluation sample order may differ from capsule."
+  ]
+}

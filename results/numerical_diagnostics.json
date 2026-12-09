@@ -1,0 +1,242 @@
+[
+  {
+    "metric": "auroc",
+    "fold": 0,
+    "batch_size": 1,
+    "value": 0.6968058968058969,
+    "reference": 0.6968058968058969,
+    "mixed_label_tied_pairs": 0
+  },
+  {
+    "metric": "auroc",
+    "fold": 0,
+    "batch_size": 64,
+    "value": 0.6968058968058969,
+    "reference": 0.6968058968058969,
+    "mixed_label_tied_pairs": 0
+  },
+  {
+    "metric": "auroc",
+    "fold": 0,
+    "batch_size": 92,
+    "value": 0.6968058968058969,
+    "reference": 0.6968058968058969,
+    "mixed_label_tied_pairs": 0
+  },
+  {
+    "metric": "auroc",
+    "fold": 1,
+    "batch_size": 1,
+    "value": 0.6914004914004915,
+    "reference": 0.6914004914004915,
+    "mixed_label_tied_pairs": 0
+  },
+  {
+    "metric": "auroc",
+    "fold": 1,
+    "batch_size": 64,
+    "value": 0.6914004914004915,
+    "reference": 0.6914004914004915,
+    "mixed_label_tied_pairs": 0
+  },
+  {
+    "metric": "auroc",
+    "fold": 1,
+    "batch_size": 92,
+    "value": 0.6914004914004915,
+    "reference": 0.6914004914004915,
+    "mixed_label_tied_pairs": 0
+  },
+  {
+    "metric": "auroc",
+    "fold": 2,
+    "batch_size": 1,
+    "value": 0.686977886977887,
+    "reference": 0.686977886977887,
+    "mixed_label_tied_pairs": 0
+  },
+  {
+    "metric": "auroc",
+    "fold": 2,
+    "batch_size": 64,
+    "value": 0.686977886977887,
+    "reference": 0.686977886977887,
+    "mixed_label_tied_pairs": 0
+  },
+  {
+    "metric": "auroc",
+    "fold": 2,
+    "batch_size": 92,
+    "value": 0.686977886977887,
+    "reference": 0.686977886977887,
+    "mixed_label_tied_pairs": 0
+  },
+  {
+    "metric": "auroc",
+    "fold": 3,
+    "batch_size": 1,
+    "value": 0.6579852579852581,
+    "reference": 0.6579852579852581,
+    "mixed_label_tied_pairs": 0
+  },
+  {
+    "metric": "auroc",
+    "fold": 3,
+    "batch_size": 64,
+    "value": 0.6579852579852581,
+    "reference": 0.6579852579852581,
+    "mixed_label_tied_pairs": 0
+  },
+  {
+    "metric": "auroc",
+    "fold": 3,
+    "batch_size": 92,
+    "value": 0.6579852579852581,
+    "reference": 0.6579852579852581,
+    "mixed_label_tied_pairs": 0
+  },
+  {
+    "metric": "auroc",
+    "fold": 4,
+    "batch_size": 1,
+    "value": 0.6867321867321867,
+    "reference": 0.6867321867321867,
+    "mixed_label_tied_pairs": 1
+  },
+  {
+    "metric": "auroc",
+    "fold": 4,
+    "batch_size": 64,
+    "value": 0.686977886977887,
+    "reference": 0.6867321867321867,
+    "mixed_label_tied_pairs": 0
+  },
+  {
+    "metric": "auroc",
+    "fold": 4,
+    "batch_size": 92,
+    "value": 0.686977886977887,
+    "reference": 0.6867321867321867,
+    "mixed_label_tied_pairs": 0
+  },
+  {
+    "metric": "auprc",
+    "fold": 0,
+    "batch_size": 1,
+    "value": 0.5751665432344975,
+    "reference": 0.5751665432344975,
+    "mixed_label_tied_pairs": 0
+  },
+  {
+    "metric": "auprc",
+    "fold": 0,
+    "batch_size": 64,
+    "value": 0.5751665432344975,
+    "reference": 0.5751665432344975,
+    "mixed_label_tied_pairs": 0
+  },
+  {
+    "metric": "auprc",
+    "fold": 0,
+    "batch_size": 92,
+    "value": 0.5751665432344975,
+    "reference": 0.5751665432344975,
+    "mixed_label_tied_pairs": 0
+  },
+  {
+    "metric": "auprc",
+    "fold": 1,
+    "batch_size": 1,
+    "value": 0.5905308273564612,
+    "reference": 0.5903870665744027,
+    "mixed_label_tied_pairs": 0
+  },
+  {
+    "metric": "auprc",
+    "fold": 1,
+    "batch_size": 64,
+    "value": 0.5905308273564612,
+    "reference": 0.5903870665744027,
+    "mixed_label_tied_pairs": 0
+  },
+  {
+    "metric": "auprc",
+    "fold": 1,
+    "batch_size": 92,
+    "value": 0.5905308273564612,
+    "reference": 0.5903870665744027,
+    "mixed_label_tied_pairs": 0
+  },
+  {
+    "metric": "auprc",
+    "fold": 2,
+    "batch_size": 1,
+    "value": 0.5616002777706564,
+    "reference": 0.5616002777706564,
+    "mixed_label_tied_pairs": 1
+  },
+  {
+    "metric": "auprc",
+    "fold": 2,
+    "batch_size": 64,
+    "value": 0.5616002777706564,
+    "reference": 0.5616002777706564,
+    "mixed_label_tied_pairs": 1
+  },
+  {
+    "metric": "auprc",
+    "fold": 2,
+    "batch_size": 92,
+    "value": 0.5616002777706564,
+    "reference": 0.5616002777706564,
+    "mixed_label_tied_pairs": 1
+  },
+  {
+    "metric": "auprc",
+    "fold": 3,
+    "batch_size": 1,
+    "value": 0.6348275896432152,
+    "reference": 0.6344529561164078,
+    "mixed_label_tied_pairs": 2
+  },
+  {
+    "metric": "auprc",
+    "fold": 3,
+    "batch_size": 64,
+    "value": 0.6344351517507774,
+    "reference": 0.6344529561164078,
+    "mixed_label_tied_pairs": 0
+  },
+  {
+    "metric": "auprc",
+    "fold": 3,
+    "batch_size": 92,
+    "value": 0.6344351517507774,
+    "reference": 0.6344529561164078,
+    "mixed_label_tied_pairs": 0
+  },
+  {
+    "metric": "auprc",
+    "fold": 4,
+    "batch_size": 1,
+    "value": 0.5708738781502813,
+    "reference": 0.5710644533408566,
+    "mixed_label_tied_pairs": 2
+  },
+  {
+    "metric": "auprc",
+    "fold": 4,
+    "batch_size": 64,
+    "value": 0.5708738781502813,
+    "reference": 0.5710644533408566,
+    "mixed_label_tied_pairs": 2
+  },
+  {
+    "metric": "auprc",
+    "fold": 4,
+    "batch_size": 92,
+    "value": 0.5708738781502813,
+    "reference": 0.5710644533408566,
+    "mixed_label_tied_pairs": 2
+  }
+]

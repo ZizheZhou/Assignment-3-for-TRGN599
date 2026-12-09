@@ -1,0 +1,159 @@
+Aligned dataframes have 1426 features in common
+Aligned dataframes have 1426 features in common
+sucessfully loaded target_classifier_0
+[0.6968058968058969]
+sucessfully loaded target_classifier_1
+[0.6914004914004915]
+sucessfully loaded target_classifier_2
+[0.686977886977887]
+sucessfully loaded target_classifier_3
+[0.6579852579852581]
+sucessfully loaded target_classifier_4
+[0.686977886977887]
+RESULT tgem auroc: 0.684029484; reference=0.683980344; gap=+0.000049140
+sucessfully loaded target_classifier_0
+[0.5751665432344975]
+sucessfully loaded target_classifier_1
+[0.5905308273564612]
+sucessfully loaded target_classifier_2
+[0.5616002777706564]
+sucessfully loaded target_classifier_3
+[0.6344351517507774]
+sucessfully loaded target_classifier_4
+[0.5708738781502813]
+RESULT tgem auprc: 0.586521336; reference=0.586534259; gap=-0.000012924
+Aligned dataframes have 1426 features in common
+Aligned dataframes have 1426 features in common
+sucessfully loaded target_classifier_0
+[0.7091428571428571]
+sucessfully loaded target_classifier_1
+[0.7308571428571428]
+sucessfully loaded target_classifier_2
+[0.602857142857143]
+sucessfully loaded target_classifier_3
+[0.7274285714285714]
+sucessfully loaded target_classifier_4
+[0.7228571428571429]
+RESULT tfu auroc: 0.698628571; reference=0.698628571; gap=+0.000000000
+sucessfully loaded target_classifier_0
+[0.7849509226071144]
+sucessfully loaded target_classifier_1
+[0.7934192092662812]
+sucessfully loaded target_classifier_2
+[0.7885246798499408]
+sucessfully loaded target_classifier_3
+[0.7806864210159556]
+sucessfully loaded target_classifier_4
+[0.7308519171434738]
+RESULT tfu auprc: 0.775686630; reference=0.775686630; gap=+0.000000000
+sucessfully loaded target_classifier_0
+[0.7258979206049149]
+sucessfully loaded target_classifier_1
+[0.775047258979206]
+sucessfully loaded target_classifier_2
+[0.7353497164461247]
+sucessfully loaded target_classifier_3
+[0.7410207939508506]
+sucessfully loaded target_classifier_4
+[0.7901701323251418]
+RESULT tem auroc: 0.753497164; reference=0.753497164; gap=+0.000000000
+sucessfully loaded target_classifier_0
+[0.7435011101540873]
+sucessfully loaded target_classifier_1
+[0.7341869928745196]
+sucessfully loaded target_classifier_2
+[0.7785677989535297]
+sucessfully loaded target_classifier_3
+[0.7235071793113851]
+sucessfully loaded target_classifier_4
+[0.7472408835608284]
+RESULT tem auprc: 0.745400793; reference=0.745400793; gap=+0.000000000
+sucessfully loaded target_classifier_0
+[0.5841209829867675]
+sucessfully loaded target_classifier_1
+[0.6143667296786388]
+sucessfully loaded target_classifier_2
+[0.6616257088846881]
+sucessfully loaded target_classifier_3
+[0.6635160680529301]
+sucessfully loaded target_classifier_4
+[0.5274102079395084]
+RESULT gem auroc: 0.610207940; reference=0.610207940; gap=+0.000000000
+sucessfully loaded target_classifier_0
+[0.6558882031103654]
+sucessfully loaded target_classifier_1
+[0.6968643505479883]
+sucessfully loaded target_classifier_2
+[0.8217094807057941]
+sucessfully loaded target_classifier_3
+[0.6861601925608408]
+sucessfully loaded target_classifier_4
+[0.7307041621614394]
+RESULT gem auprc: 0.718265278; reference=0.718265278; gap=+0.000000000
+sucessfully loaded target_classifier_0
+[0.7125]
+sucessfully loaded target_classifier_1
+[0.6425000000000001]
+sucessfully loaded target_classifier_2
+[0.6925]
+sucessfully loaded target_classifier_3
+[0.6475]
+sucessfully loaded target_classifier_4
+[0.62]
+RESULT cis auroc: 0.663000000; reference=0.663000000; gap=+0.000000000
+sucessfully loaded target_classifier_0
+[0.7736124009007783]
+sucessfully loaded target_classifier_1
+[0.7735114820095838]
+sucessfully loaded target_classifier_2
+[0.791774450863107]
+sucessfully loaded target_classifier_3
+[0.8156487045961069]
+sucessfully loaded target_classifier_4
+[0.7935995668430931]
+RESULT cis auprc: 0.789629321; reference=0.789629321; gap=+0.000000000
+sucessfully loaded target_classifier_0
+[0.6863905325443788]
+sucessfully loaded target_classifier_1
+[0.7633136094674556]
+sucessfully loaded target_classifier_2
+[0.7159763313609467]
+sucessfully loaded target_classifier_3
+[0.7810650887573964]
+sucessfully loaded target_classifier_4
+[0.7692307692307693]
+RESULT sor auroc: 0.743195266; reference=0.743195266; gap=+0.000000000
+sucessfully loaded target_classifier_0
+[0.7598045911644387]
+sucessfully loaded target_classifier_1
+[0.7486326057843085]
+sucessfully loaded target_classifier_2
+[0.7835046973216775]
+sucessfully loaded target_classifier_3
+[0.7390087737340059]
+sucessfully loaded target_classifier_4
+[0.7632715895215894]
+RESULT sor auprc: 0.758844452; reference=0.758844452; gap=+0.000000000
+sucessfully loaded target_classifier_0
+[0.7999999999999999]
+sucessfully loaded target_classifier_1
+[0.7636363636363637]
+sucessfully loaded target_classifier_2
+[0.8181818181818181]
+sucessfully loaded target_classifier_3
+[0.8090909090909091]
+sucessfully loaded target_classifier_4
+[0.8]
+RESULT fu auroc: 0.798181818; reference=0.798181818; gap=+0.000000000
+sucessfully loaded target_classifier_0
+[0.8551844015118008]
+sucessfully loaded target_classifier_1
+[0.8258356676003734]
+sucessfully loaded target_classifier_2
+[0.7325345732698674]
+sucessfully loaded target_classifier_3
+[0.8002052114552115]
+sucessfully loaded target_classifier_4
+[0.8208120122052011]
+RESULT fu auprc: 0.806914373; reference=0.806914373; gap=+0.000000000
+Saved 70 checkpoint evaluations to /Users/zzz/Documents/ChatGPT/Assignment3/results

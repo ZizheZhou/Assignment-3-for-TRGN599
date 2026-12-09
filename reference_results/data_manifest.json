@@ -1,0 +1,45 @@
+{
+  "source": "https://zenodo.org/records/4776448/files/data.zip?download=1",
+  "files": [
+    {
+      "file": "data/tcga_gdsc_drug_mapping.csv",
+      "bytes": 405,
+      "sha256": "2aa6278b99809c55b0aa757f979615afa15f8e21cf7b6fe4195a359c2313fc9f"
+    },
+    {
+      "file": "data/tcga/tcga_drug_first_treatment.csv",
+      "bytes": 43179,
+      "sha256": "284ea7d1935a8b2469540ffda498ed618c26952d1c58e121d81ec398e6815ef5"
+    },
+    {
+      "file": "data/tcga/tcga_drug_first_response.csv",
+      "bytes": 88775,
+      "sha256": "f831d92bc35f348cb1bf1babe8d90c61771bb8a0c65b7cb281c24b9e35e0ece3"
+    },
+    {
+      "file": "data/preprocessed_dat/uq1000_feature.csv",
+      "bytes": 311067453,
+      "sha256": "3d9f2054d3ecc72029acbc7c2341afc669a5fc2e218f285a49062ac52a2100c9"
+    },
+    {
+      "file": "data/preprocessed_dat/gem_non_gex.csv",
+      "bytes": 1568472,
+      "sha256": "aebfd3dc22aef3ef4d3d28cb783db3ceee00e186a21e334e1e1a019281e54508"
+    },
+    {
+      "file": "data/preprocessed_dat/gem_res_gex.csv",
+      "bytes": 1057920,
+      "sha256": "611478fb9e89c604f39c572951ab3872b0e84d5ac782ac56c0646f2f0125b87c"
+    },
+    {
+      "file": "data/preprocessed_dat/fu_non_gex.csv",
+      "bytes": 717307,
+      "sha256": "a7605a066a1c27ebfbc56fe2d373863c49c2dafee13d2ff35030eab645d2a197"
+    },
+    {
+      "file": "data/preprocessed_dat/fu_res_gex.csv",
+      "bytes": 1001099,
+      "sha256": "6b33a03019924eb615cf6e05cb239ceb0d4f87f43b3617b8c1092fe39e0589f4"
+    }
+  ]
+}
